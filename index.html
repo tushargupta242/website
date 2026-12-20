@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Get a loan against your car with Vision Marketing. Quick and transparent loan assistance.">
+<title>Loan On Car | Vision Marketing</title>
+
+<style>
+:root {
+  --gold: #d6ad60;
+  --dark: #101010;
+  --light: #f7f7f7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: #222;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input {
+  font: inherit;
+}
+
+/* NAVBAR */
+
+header {
+  background: #101010;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 3px 15px #0002;
+}
+
+.logo {
+   font-size: 21px;
+   font-weight: 800;
+   letter-spacing: 1.2px;
+   color: var(--gold);
+   display: inline-block;
+   transition: transform .25s ease, text-shadow .25s ease, letter-spacing .25s ease;
+   animation: brandGlow 3s ease-in-out infinite;
+}
+.logo span { color: white; }
+.logo:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; border-radius: 3px; }
+.logo:hover {
+   transform: translateY(-2px) scale(1.035);
+   letter-spacing: 1.7px;
+   text-shadow: 0 0 12px #d6ad6080;
+}
+@keyframes brandGlow {
+   0%, 100% { text-shadow: 0 0 0 #d6ad6000; }
+   50% { text-shadow: 0 0 12px #d6ad6055; }
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.call-btn {
+  background: var(--gold);
+  color: #111;
+  padding: 11px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* HERO */
+
+.hero {
+   background:
+     linear-gradient(100deg, #080808f2 0%, #080808d9 48%, #080808a8 100%),
+     url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85");
+   background-size: cover;
+   background-position: center;
+   color: white;
+   min-height: calc(100svh - 76px);
+   display: grid;
+   grid-template-columns: minmax(0, 1.12fr) minmax(340px, .78fr);
+   align-items: center;
+   gap: clamp(28px, 5vw, 72px);
+   padding: 38px 7%;
+}
+.hero-content { max-width: 680px; }
+.hero-form-wrap {
+   width: 100%;
+   max-width: 470px;
+   justify-self: end;
+}
+.hero-form-wrap .form-container {
+   background: rgba(255,255,255,.97);
+   border: 1px solid #d6ad6066;
+   box-shadow: 0 24px 70px #0008;
+   backdrop-filter: blur(12px);
+}
+.form-kicker {
+   color: #a77d34;
+   text-align: center;
+   font-size: 11px;
+   font-weight: 800;
+   letter-spacing: 2px;
+   margin-bottom: 8px;
+}
+
+.tag {
+  color: var(--gold);
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 66px);
+  line-height: 1.12;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: #ddd;
+  font-size: 17px;
+  max-width: 570px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.primary-btn, .secondary-btn {
+  padding: 15px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.primary-btn {
+  background: var(--gold);
+  color: #111;
+}
+
+.secondary-btn {
+  border: 1px solid white;
+  color: white;
+}
+
+/* COMMON SECTIONS */
+
+section {
+  padding: 75px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+  color: #151515;
+}
+
+.section-heading p {
+  color: #666;
+}
+
+.gold-text {
+  color: #b58b40;
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  background: #181818;
+  color: white;
+  padding: 24px 7%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  gap: 20px;
+}
+
+.trust-strip strong {
+  color: var(--gold);
+  font-size: 23px;
+  display: block;
+}
+
+/* BENEFITS */
+
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.benefit-card {
+  background: white;
+  padding: 28px 22px;
+  border-radius: 10px;
+  border: 1px solid #eaeaea;
+  transition: .3s;
+}
+
+.benefit-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px #0001;
+}
+
+.benefit-icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.benefit-card h3 {
+  margin-bottom: 10px;
+  font-size: 19px;
+}
+
+.benefit-card p {
+  color: #666;
+  font-size: 14px;
+}
+
+/* LOAN FEATURES */
+
+.features-section {
+  background: #111;
+  color: white;
+}
+
+.features-section .section-heading h2 {
+  color: white;
+}
+
+.features-section .section-heading p {
+  color: #bbb;
+}
+
+.feature-list {
+  max-width: 850px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.feature {
+  border: 1px solid #393939;
+  padding: 20px;
+  border-radius: 8px;
+  color: #ddd;
+}
+
+.feature span {
+  color: var(--gold);
+  margin-right: 10px;
+}
+
+/* PROCESS */
+
+.process {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  text-align: center;
+}
+
+.process-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.process-number {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #111;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0 auto 20px;
+}
+
+/* FORM SECTION */
+
+.form-section {
+  background: #ece8df;
+}
+
+.form-container {
+  max-width: 580px;
+  background: white;
+  padding: 38px;
+  border-radius: 13px;
+  margin: auto;
+  box-shadow: 0 12px 40px #00000010;
+}
+
+.hero-form-wrap .form-container h2 {
+  text-align: center;
+  font-size: 29px;
+  margin-bottom: 8px;
+}
+
+.hero-form-wrap .form-container > p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 28px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  transition: .2s;
+}
+
+.form-group input:focus {
+  border-color: #b58b40;
+  box-shadow: 0 0 0 3px #d6ad6020;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #171717;
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.submit-btn:hover {
+  background: #b58b40;
+  color: #111;
+}
+
+.submit-btn:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.form-note {
+  font-size: 12px;
+  color: #777;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* DISCLAIMER */
+
+.disclaimer {
+  background: #f4f4f4;
+  padding: 35px 8%;
+  font-size: 13px;
+  color: #666;
+}
+
+/* FOOTER */
+
+footer {
+  background: #101010;
+  color: white;
+  padding: 40px 8%;
+  text-align: center;
+}
+
+footer h3 {
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+footer a {
+  color: var(--gold);
+}
+
+/* SUCCESS POPUP */
+
+.popup-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.75);
+  z-index: 999;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.popup-overlay.show {
+  display: flex;
+  animation: fadeIn .3s ease;
+}
+
+.popup {
+  background: white;
+  width: 100%;
+  max-width: 430px;
+  border-radius: 17px;
+  padding: 38px 28px;
+  text-align: center;
+  position: relative;
+  animation: popUp .35s ease;
+}
+
+.success-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 20px;
+  background: #e5f7ed;
+  color: #159653;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.popup h2 {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.popup-name {
+  font-size: 23px;
+  color: #b58b40;
+  font-weight: bold;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.popup p {
+  color: #666;
+  font-size: 15px;
+}
+
+.popup-phone {
+  font-size: 23px;
+  color: #171717;
+  font-weight: bold;
+  margin: 13px 0;
+}
+
+.popup-done {
+  background: #171717;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popUp {
+  from { transform: translateY(25px) scale(.95); }
+  to { transform: translateY(0) scale(1); }
+}
+
+/* MOBILE */
+
+@media(max-width: 850px) {
+   .hero {
+     grid-template-columns: 1fr;
+     min-height: auto;
+     gap: 32px;
+     padding: 48px 6%;
+   }
+   .hero-content { max-width: 760px; }
+   .hero-form-wrap { justify-self: start; max-width: 560px; }
+  .benefits {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 16px 5%;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+
+  .call-btn {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .hero {
+    min-height: 540px;
+    padding: 65px 6%;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .benefits,
+  .feature-list,
+  .process,
+  .trust-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .form-container {
+    padding: 25px 20px;
+  }
+
+  .popup {
+    padding: 32px 20px;
+  }
+}
+
+/* PREMIUM HERO ENQUIRY FORM */
+.hero-form-wrap {
+  position: relative;
+  isolation: isolate;
+}
+.hero-form-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 17px;
+  background: linear-gradient(135deg, #f4d58f, #a9782e 48%, #f8e7bd);
+  z-index: -1;
+  opacity: .9;
+}
+.hero-form-wrap .form-container {
+  position: relative;
+  overflow: hidden;
+  padding: 34px 32px 28px;
+  border-radius: 15px;
+  background: linear-gradient(160deg, #fff 0%, #fbf8f1 100%);
+}
+.hero-form-wrap .form-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #9b6d27, #e5c27e, #9b6d27);
+}
+.form-kicker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 0 auto 10px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #f5ead4;
+  border: 1px solid #ead7b2;
+  color: #8d6428;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+.form-kicker::before {
+  content: "✦";
+  font-size: 12px;
+}
+.hero-form-wrap .form-container h2 {
+  color: #171717;
+  font-size: clamp(25px, 3vw, 31px);
+  line-height: 1.2;
+  margin: 3px 0 9px;
+}
+.hero-form-wrap .form-container > p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 auto 19px;
+  max-width: 350px;
+}
+.form-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 21px;
+  color: #92703d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+.progress-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #b78a42;
+  box-shadow: 0 0 0 4px #ead9b9;
+}
+.progress-line {
+  flex: 1;
+  height: 1px;
+  background: #e8dcc6;
+}
+.progress-step {
+  color: #999;
+  font-variant-numeric: tabular-nums;
+}
+.hero-form-wrap .form-group {
+  margin-bottom: 17px;
+}
+.hero-form-wrap .form-group label {
+  color: #292929;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+.hero-form-wrap .form-group input {
+  min-height: 53px;
+  padding: 14px 16px;
+  border: 1px solid #e2ded5;
+  border-radius: 9px;
+  background: #fff;
+  color: #191919;
+  font-size: 15px;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.hero-form-wrap .form-group input::placeholder {
+  color: #aaa;
+}
+.hero-form-wrap .form-group input:hover {
+  border-color: #c7a66c;
+}
+.hero-form-wrap .form-group input:focus {
+  border-color: #b58b40;
+  box-shadow: 0 0 0 4px #d6ad6026;
+  transform: translateY(-1px);
+}
+.hero-form-wrap .submit-btn {
+  min-height: 55px;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #171717, #34302a);
+  box-shadow: 0 8px 18px #17171724;
+  font-size: 15px;
+  letter-spacing: .2px;
+}
+.hero-form-wrap .submit-btn:hover {
+  background: linear-gradient(110deg, #b58b40, #e2bd75);
+  color: #171717;
+  transform: translateY(-2px);
+  box-shadow: 0 11px 22px #b58b4033;
+}
+.hero-form-wrap .submit-btn:active {
+  transform: translateY(0);
+}
+.hero-form-wrap .form-note {
+  margin: 13px auto 0;
+  max-width: 350px;
+  color: #89847b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+@media(max-width: 600px) {
+  .hero-form-wrap .form-container {
+    padding: 29px 21px 23px;
+  }
+  .hero-form-wrap .form-group input {
+    min-height: 51px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="#home" aria-label="Vision Marketing home">VISION <span>MARKETING</span></a>
+
+  <nav class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#advantages">Advantages</a>
+    <a href="#features">Features</a>
+    <a href="#lead-form">Apply Now</a>
+  </nav>
+
+  <a class="call-btn" href="tel:8448252722">☎ 8448252722</a>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">Loan Against Car Assistance</div>
+
+    <h1>Make Your Liability <span>An Asset!</span></h1>
+
+    <p>
+      Unlock funds using your car for personal and business needs.
+      Explore loan options with ICICI Bank through Vision Marketing.
+      Transparent, fast and trusted loan assistance.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#lead-form" class="primary-btn">
+        Get My Free Eligibility Check →
+      </a>
+
+      <a href="tel:8448252722" class="secondary-btn">
+        Call Us
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-form-wrap" id="lead-form">
+    <div class="form-container">
+      <div class="form-kicker">QUICK &amp; SIMPLE ENQUIRY</div>
+      <h2>Get a Call Back</h2>
+      <p>Share your details and our team will help you explore suitable car-loan options.</p>
+
+    <div class="form-progress"><span class="progress-dot"></span><span>JUST 2 DETAILS</span><span class="progress-line"></span><span class="progress-step">01 / 01</span></div>
+
+    <form id="leadForm"
+      target="googleFormFrame"
+      action="https://docs.google.com/forms/d/e/1FAIpQLSdLUeDawz3raguA2v8arsTrySXStq5okwMFNG068rL_vZYPwQ/viewform?usp=pp_url"
+      method="POST">
+
+      <div class="form-group">
+        <label for="fullName">Full Name *</label>
+
+        <input
+          type="text"
+          id="fullName"
+          name="entry.NAME_FIELD_ID"
+          placeholder="Enter your full name"
+          maxlength="80"
+          autocomplete="name"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number *</label>
+
+        <input
+          type="tel"
+          id="phone"
+          name="entry.PHONE_FIELD_ID"
+          placeholder="Enter 10-digit mobile number"
+          inputmode="numeric"
+          maxlength="10"
+          pattern="[6-9][0-9]{9}"
+          autocomplete="tel-national"
+          title="Enter a valid 10-digit Indian mobile number"
+          required>
+      </div>
+
+      <button type="submit" class="submit-btn" id="submitBtn">
+        Submit My Details →
+      </button>
+
+      <p class="form-note">
+        By submitting, you request a call regarding your loan enquiry.
+        Please submit only if you agree to be contacted.
+      </p>
+
+    </form>
+
+    <iframe
+      name="googleFormFrame"
+      id="googleFormFrame"
+      style="display:none">
+    </iframe>
+    </div>
+  </div>
+
+</section>
+
+<!-- TRUST STRIP -->
+
+<div class="trust-strip">
+  <div>
+    <strong>1–7 Years</strong>
+    Flexible Tenure
+  </div>
+
+  <div>
+    <strong>2 Minutes</strong>
+    Free Enquiry
+  </div>
+
+  <div>
+    <strong>Doorstep</strong>
+    Assistance
+  </div>
+</div>
+
+<!-- ADVANTAGES -->
+
+<section id="advantages">
+  <div class="section-heading">
+    <h2>Why Choose <span class="gold-text">Our Loan Assistance?</span></h2>
+    <p>
+      Explore convenient loan options designed around your financial needs.
+    </p>
+  </div>
+
+  <div class="benefits">
+
+    <div class="benefit-card">
+      <div class="benefit-icon">💰</div>
+      <h3>Flexible Loan Options</h3>
+      <p>
+        Explore loan amounts based on your car, eligibility and lender criteria.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="benefit-icon">⚡</div>
+      <h3>Quick Process</h3>
+      <p>
+        Simple enquiry process and assistance throughout your application.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="benefit-icon">📅</div>
+      <h3>Flexible Tenure</h3>
+      <p>
+        Explore repayment periods from 1 to 7 years, subject to approval.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="benefit-icon">🤝</div>
+      <h3>Doorstep Assistance</h3>
+      <p>
+        Get assistance from our team throughout the loan application process.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+
+<section class="features-section" id="features">
+
+  <div class="section-heading">
+    <h2>Loan Against Car Features</h2>
+    <p>Explore the available benefits for eligible customers.</p>
+  </div>
+
+  <div class="feature-list">
+
+    <div class="feature"><span>✔</span> Loans for personal and business needs</div>
+
+    <div class="feature"><span>✔</span> Flexible repayment tenure from 1 to 7 years</div>
+
+    <div class="feature"><span>✔</span> Online enquiry and application assistance</div>
+
+    <div class="feature"><span>✔</span> Competitive interest rates on eligible offers</div>
+
+    <div class="feature"><span>✔</span> Assistance with eligible existing car loan top-ups</div>
+
+    <div class="feature"><span>✔</span> Funds disbursed to your bank account after approval</div>
+
+  </div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section>
+  <div class="section-heading">
+    <h2>How It Works</h2>
+    <p>Three simple steps to start your loan enquiry.</p>
+  </div>
+
+  <div class="process">
+
+    <div class="process-card">
+      <div class="process-number">1</div>
+      <h3>Submit Details</h3>
+      <p>Enter your name and mobile number in the enquiry form.</p>
+    </div>
+
+    <div class="process-card">
+      <div class="process-number">2</div>
+      <h3>Get a Call</h3>
+      <p>Our team can contact you to discuss available loan options.</p>
+    </div>
+
+    <div class="process-card">
+      <div class="process-number">3</div>
+      <h3>Explore Loan Options</h3>
+      <p>Proceed with the lender's eligibility and application process.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Lead form moved into the first-screen hero -->
+
+<!-- DISCLAIMER -->
+
+<div class="disclaimer">
+  <strong>Disclaimer:</strong>
+  This website is operated by an independent channel partner
+  facilitating loan enquiries through ICICI Bank. We are not ICICI
+  Bank itself. Loan approval, interest rates, loan amounts and terms
+  are solely at the lender's discretion. All offers are subject to
+  eligibility, approval and applicable lender terms.
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+  <h3>VISION MARKETING</h3>
+
+  <p>Loan On Car – Loan Against Car Assistance</p>
+
+  <p style="margin:15px 0">
+    Contact:
+    <a href="tel:8448252722">8448252722</a>
+  </p>
+
+  <p style="color:#888;font-size:13px">
+    © 2026 Vision Marketing. All Rights Reserved.
+  </p>
+</footer>
+
+<!-- SUCCESS POPUP -->
+
+<div class="popup-overlay" id="successPopup">
+
+  <div class="popup" role="dialog" aria-modal="true"
+    aria-labelledby="popupTitle">
+
+    <div class="success-icon">✓</div>
+
+    <h2 id="popupTitle">Thank You for Applying!</h2>
+
+    <div class="popup-name" id="customerName">
+      Customer Name
+    </div>
+
+    <p>
+      Your enquiry has been submitted successfully.
+    </p>
+
+    <p style="margin-top:20px">
+      You have requested a call on this number:
+    </p>
+
+    <div class="popup-phone" id="customerPhone">
+      0000000000
+    </div>
+
+    <p>Our team will contact you regarding your enquiry.</p>
+
+    <button class="popup-done" id="doneBtn">
+      Done
+    </button>
+
+  </div>
+</div>
+
+<script>
+
+// GOOGLE FORM SUBMISSION
+
+const form = document.getElementById("leadForm");
+const popup = document.getElementById("successPopup");
+const frame = document.getElementById("googleFormFrame");
+const submitBtn = document.getElementById("submitBtn");
+
+let customer = {};
+let waitingForResponse = false;
+
+// Google Form iframe response
+frame.addEventListener("load", function () {
+
+  if (!waitingForResponse) return;
+
+  waitingForResponse = false;
+
+  submitBtn.disabled = false;
+  submitBtn.textContent = "Submit My Details →";
+
+  document.getElementById("customerName").textContent =
+    customer.name;
+
+  document.getElementById("customerPhone").textContent =
+    customer.phone;
+
+  popup.classList.add("show");
+
+  form.reset();
+});
+
+form.addEventListener("submit", function (event) {
+
+  if (!form.reportValidity()) {
+    event.preventDefault();
+    return;
+  }
+
+  const name = document.getElementById("fullName").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+
+  if (name.length < 2) {
+    event.preventDefault();
+    alert("Please enter your full name.");
+    return;
+  }
+
+  if (!/^[6-9][0-9]{9}$/.test(phone)) {
+    event.preventDefault();
+    alert("Please enter a valid 10-digit mobile number.");
+    return;
+  }
+
+  customer = {
+    name: name,
+    phone: phone
+  };
+
+  waitingForResponse = true;
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = "Submitting...";
+
+  // The browser submits the form to the hidden Google Forms iframe.
+  // The iframe load event displays the personalized popup.
+
+  setTimeout(function () {
+
+    if (waitingForResponse) {
+      waitingForResponse = false;
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Submit My Details →";
+
+      alert(
+        "We could not confirm the submission. Please check your Google Form configuration and try again."
+      );
+    }
+
+  }, 15000);
+
+});
+
+// CLOSE POPUP
+
+document.getElementById("doneBtn").addEventListener("click", function () {
+  popup.classList.remove("show");
+});
+
+popup.addEventListener("click", function (event) {
+  if (event.target === popup) {
+    popup.classList.remove("show");
+  }
+});
+
+document.addEventListener("keydown", function (event) {
+  if (event.key === "Escape") {
+    popup.classList.remove("show");
+  }
+});
+
+</script>
+
+</body>
+</html>
